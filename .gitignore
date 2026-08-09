@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Scratch / temp files
+scratch/
+
+# Audio recordings (generated during interviews)
+*.wav
+*.mp3
+*.ogg
+
+# Uploaded files (resumes, job descriptions)
+*.pdf
+
+# Environment variables / secrets
+.env
+*.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
